@@ -1,4 +1,4 @@
-# Requisitos e instalaciones
+# Requisitos e instalación
 
 1. Instalar pip
 
